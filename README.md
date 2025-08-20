@@ -18,6 +18,7 @@ Este projeto consiste em uma API básica desenvolvida com Express e Faker.js, re
    ```bash
    git clone https://github.com/seu-usuario/seu-repo.git
    cd seu-repo
+   ```
 
 # Como Executar o Projeto
 
@@ -26,14 +27,17 @@ Siga os passos abaixo para rodar a API localmente:
 2. **Acesse a pasta do projeto:**
    ```bash
    cd seu-repo
+   ```
 
 3. **Instale as dependências:**
    ```bash
    npm install
+   ```
 
 4. **Inicie o servidor:**
    ```bash
    node index.js
+   ```
 
 5. **Acesse os endpoints no Thunder Client:**
 
